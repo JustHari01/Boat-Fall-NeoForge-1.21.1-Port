@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="BSD-3-Clause (Boat Fall); MIT (credited RandomPatches ancestry)"
+[[mods]]
+modId="boatfall"
+version="1.2.1-alpha.1"
+displayName="Boat Fall (Unofficial NeoForge Port)"
+authors="EcoBuilder13; original behavior from TheRandomLabs; unofficial adaptation by Hari_Porter"
+displayURL="https://modrinth.com/mod/boat-fall"
+description="Gameplay change on by default: high landings break boats, may injure occupants, and drop chest-boat inventory on the ground. Unofficial AI-assisted port of EcoBuilder13's Boat Fall 1.2.1."
+[[dependencies.boatfall]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.boatfall]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="boat-fall.mixins.json"

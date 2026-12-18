@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.boatfall.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BoatLandingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
